@@ -5,7 +5,7 @@ bcrypt @ file:///Users/builder/ci_310/bcrypt_1642543383457/work
 beautifulsoup4 @ file:///private/var/folders/sy/f16zz6x50xz3113nwtb9bvq00000gp/T/abs_croot-cdiouih5/beautifulsoup4_1650462164803/work
 Bottleneck @ file:///opt/concourse/worker/volumes/live/f7139d11-2eee-4f6e-48cd-73168dc9e900/volume/bottleneck_1648028909796/work
 brotlipy==0.7.0
-certifi==2024.7.4
+certifi==2026.10.18
 cffi @ file:///Users/builder/ci_310/cffi_1643393868399/work
 charset-normalizer @ file:///tmp/build/80754af9/charset-normalizer_1630003229654/work
 click @ file:///opt/concourse/worker/volumes/live/2d66025a-4d79-47c4-43be-6220928b6c82/volume/click_1646056610594/work
