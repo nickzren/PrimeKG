@@ -4,7 +4,7 @@ Automat
 bcrypt
 beautifulsoup4
 Bottleneck
-brotlipy==0.7.0
+Brotli==1.2.1
 certifi==2026.10.18
 cffi
 charset-normalizer 
