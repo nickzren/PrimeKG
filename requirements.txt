@@ -4,7 +4,7 @@ Automat @ file:///tmp/build/80754af9/automat_1600298431173/work
 bcrypt @ file:///Users/builder/ci_310/bcrypt_1642543383457/work
 beautifulsoup4 @ file:///private/var/folders/sy/f16zz6x50xz3113nwtb9bvq00000gp/T/abs_croot-cdiouih5/beautifulsoup4_1650462164803/work
 Bottleneck @ file:///opt/concourse/worker/volumes/live/f7139d11-2eee-4f6e-48cd-73168dc9e900/volume/bottleneck_1648028909796/work
-brotlipy==0.7.0
+Brotli==1.2.1
 certifi==2026.10.18
 cffi @ file:///Users/builder/ci_310/cffi_1643393868399/work
 charset-normalizer @ file:///tmp/build/80754af9/charset-normalizer_1630003229654/work
